@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "contract_version": "1.0",
+  "id": "SIL-010",
+  "slug": "dependency-planner",
+  "title": "План зависимостей",
+  "category": "java-core",
+  "topic": "graph-topological-order",
+  "level": "Hard",
+  "estimated_minutes": 90,
+  "skills": [
+    "Ориентированные графы",
+    "Топологическая сортировка",
+    "Приоритетная очередь"
+  ],
+  "prerequisites": [
+    "Java 21",
+    "List",
+    "Map",
+    "Set",
+    "Очереди"
+  ],
+  "java_version": 21,
+  "status": "published",
+  "publication_date": "2026-12-04",
+  "planned_publication_date": null,
+  "telegram_url": null,
+  "entrypoint": "src/main/java/dev/syncidea/lab/planning/DependencyPlanner.java",
+  "acceptance_criteria": [
+    "Все задачи встречаются ровно один раз после своих предпосылок",
+    "На каждом шаге выбирается наименьшая готовая задача",
+    "Повторяющиеся рёбра не влияют на результат",
+    "Любой цикл обнаруживается, даже в отдельной компоненте"
+  ],
+  "reference_verified": true
+}

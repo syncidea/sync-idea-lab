@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "contract_version": "1.0",
+  "id": "SIL-006",
+  "slug": "reading-streak",
+  "title": "Серия чтения",
+  "category": "java-core",
+  "topic": "arrays-consecutive-runs",
+  "level": "Easy",
+  "estimated_minutes": 15,
+  "skills": [
+    "Массивы",
+    "Циклы",
+    "Счётчики"
+  ],
+  "prerequisites": [
+    "Java 21",
+    "boolean[]",
+    "Условия"
+  ],
+  "java_version": 21,
+  "status": "published",
+  "publication_date": "2026-12-04",
+  "planned_publication_date": null,
+  "telegram_url": null,
+  "entrypoint": "src/main/java/dev/syncidea/lab/reading/ReadingStreak.java",
+  "acceptance_criteria": [
+    "Находится самая длинная серия дней подряд",
+    "Пропуск разделяет серии",
+    "Пустой массив даёт 0",
+    "Входной массив сохраняется"
+  ],
+  "reference_verified": true
+}
