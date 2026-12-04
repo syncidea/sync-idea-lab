@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "contract_version": "1.0",
+  "id": "SIL-007",
+  "slug": "filename-extension",
+  "title": "Расширение файла",
+  "category": "java-core",
+  "topic": "strings-filename-boundaries",
+  "level": "Easy",
+  "estimated_minutes": 20,
+  "skills": [
+    "Строки",
+    "Поиск последнего разделителя",
+    "Optional"
+  ],
+  "prerequisites": [
+    "Java 21",
+    "String",
+    "Optional"
+  ],
+  "java_version": 21,
+  "status": "published",
+  "publication_date": "2026-12-04",
+  "planned_publication_date": null,
+  "telegram_url": null,
+  "entrypoint": "src/main/java/dev/syncidea/lab/files/FilenameExtension.java",
+  "acceptance_criteria": [
+    "Используется последняя точка",
+    "Одиночная начальная точка не образует расширение",
+    "Исходный регистр и символы сохраняются",
+    "Пути и пустые имена отклоняются"
+  ],
+  "reference_verified": true
+}

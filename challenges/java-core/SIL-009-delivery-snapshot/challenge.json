@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "contract_version": "1.0",
+  "id": "SIL-009",
+  "slug": "delivery-snapshot",
+  "title": "Снимок доставок",
+  "category": "java-core",
+  "topic": "event-deduplication-revisions",
+  "level": "Middle",
+  "estimated_minutes": 50,
+  "skills": [
+    "Map",
+    "Дедупликация",
+    "Обработка событий вне порядка"
+  ],
+  "prerequisites": [
+    "Java 21",
+    "List",
+    "Map",
+    "record",
+    "enum"
+  ],
+  "java_version": 21,
+  "status": "published",
+  "publication_date": "2026-12-04",
+  "planned_publication_date": null,
+  "telegram_url": null,
+  "entrypoint": "src/main/java/dev/syncidea/lab/delivery/DeliverySnapshot.java",
+  "acceptance_criteria": [
+    "Берётся статус с наибольшей ревизией по каждой доставке",
+    "Повтор одного и того же события допустим",
+    "Конфликт обнаруживается на любой ревизии",
+    "Результат не зависит от порядка событий"
+  ],
+  "reference_verified": true
+}

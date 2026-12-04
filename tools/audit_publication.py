@@ -5,8 +5,19 @@ from lab import ROOT, require, main_guard
 from validate_catalog import SECRET, validate_public_png
 
 FORBIDDEN_PARTS = {".private", ".local", "private", "solutions", "reference-solutions", "reference", "hidden-tests", "target"}
-STARTER_CLASSES = {"idempotencyregistry.java", "stabledistinct.java", "stockcounter.java",
-                   "usernamenormalizer.java", "orderstatuscounter.java", "bookingwindow.java"}
+STARTER_CLASSES = {
+    "bookingwindow.java",
+    "deliverysnapshot.java",
+    "dependencyplanner.java",
+    "filenameextension.java",
+    "idempotencyregistry.java",
+    "orderstatuscounter.java",
+    "readingstreak.java",
+    "stabledistinct.java",
+    "staymerger.java",
+    "stockcounter.java",
+    "usernamenormalizer.java",
+}
 
 
 def check_blob(path: str, data: bytes):

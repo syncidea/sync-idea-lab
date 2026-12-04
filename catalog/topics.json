@@ -5,6 +5,11 @@
     {"id": "SIL-002", "slug": "low-stock-counter", "category": "java-core", "topic": "arrays-loops", "level": "Easy", "status": "published", "fixture": null},
     {"id": "SIL-003", "slug": "username-normalizer", "category": "java-core", "topic": "strings-locale", "level": "Easy", "status": "published", "fixture": null},
     {"id": "SIL-004", "slug": "order-status-counter", "category": "java-core", "topic": "lists-maps-enums", "level": "Easy", "status": "published", "fixture": null},
-    {"id": "SIL-005", "slug": "booking-window", "category": "java-core", "topic": "java-time-boundaries", "level": "Easy", "status": "published", "fixture": null}
+    {"id": "SIL-005", "slug": "booking-window", "category": "java-core", "topic": "java-time-boundaries", "level": "Easy", "status": "published", "fixture": null},
+    {"id": "SIL-006", "slug": "reading-streak", "category": "java-core", "topic": "arrays-consecutive-runs", "level": "Easy", "status": "published", "fixture": null},
+    {"id": "SIL-007", "slug": "filename-extension", "category": "java-core", "topic": "strings-filename-boundaries", "level": "Easy", "status": "published", "fixture": null},
+    {"id": "SIL-008", "slug": "stay-merger", "category": "java-core", "topic": "sorting-interval-union", "level": "Middle", "status": "published", "fixture": null},
+    {"id": "SIL-009", "slug": "delivery-snapshot", "category": "java-core", "topic": "event-deduplication-revisions", "level": "Middle", "status": "published", "fixture": null},
+    {"id": "SIL-010", "slug": "dependency-planner", "category": "java-core", "topic": "graph-topological-order", "level": "Hard", "status": "published", "fixture": null}
   ]
 }

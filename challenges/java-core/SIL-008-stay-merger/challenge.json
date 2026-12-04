@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "contract_version": "1.0",
+  "id": "SIL-008",
+  "slug": "stay-merger",
+  "title": "Объединение броней",
+  "category": "java-core",
+  "topic": "sorting-interval-union",
+  "level": "Middle",
+  "estimated_minutes": 45,
+  "skills": [
+    "LocalDate",
+    "Сортировка",
+    "Объединение интервалов"
+  ],
+  "prerequisites": [
+    "Java 21",
+    "List",
+    "record",
+    "Comparator"
+  ],
+  "java_version": 21,
+  "status": "published",
+  "publication_date": "2026-12-04",
+  "planned_publication_date": null,
+  "telegram_url": null,
+  "entrypoint": "src/main/java/dev/syncidea/lab/stays/StayMerger.java",
+  "acceptance_criteria": [
+    "Пересечения и соприкасающиеся интервалы объединяются",
+    "Вложенные интервалы не укорачивают результат",
+    "Непересекающиеся результаты отсортированы",
+    "Исходный список не меняется"
+  ],
+  "reference_verified": true
+}

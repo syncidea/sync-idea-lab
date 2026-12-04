@@ -19,6 +19,11 @@
     <module>challenges/java-core/SIL-003-username-normalizer</module>
     <module>challenges/java-core/SIL-004-order-status-counter</module>
     <module>challenges/java-core/SIL-005-booking-window</module>
+    <module>challenges/java-core/SIL-006-reading-streak</module>
+    <module>challenges/java-core/SIL-007-filename-extension</module>
+    <module>challenges/java-core/SIL-008-stay-merger</module>
+    <module>challenges/java-core/SIL-009-delivery-snapshot</module>
+    <module>challenges/java-core/SIL-010-dependency-planner</module>
   </modules>
   <dependencyManagement>
     <dependencies>
